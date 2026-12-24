@@ -1,0 +1,66 @@
+{
+  "passed": true,
+  "acceptance": "host-load",
+  "runtimeVerified": false,
+  "checkedAt": "2026-12-23T23:39:00.000Z",
+  "dsh": "0.2.2-rc.1",
+  "plugin": "1.4.0",
+  "platform": "Windows",
+  "node": "24.21.0",
+  "environment": "npm-installed DSH CLI, isolated DSH_HOME and a profile created from the shipped web template",
+  "model": "none; no provider credentials or local model fixture, so conversation turns were not exercised",
+  "checks": {
+    "pluginActivatedWithoutWarnings": true,
+    "compatibilityReportCompatible": true,
+    "httpRouteRegistered": true,
+    "anonymousHTTPStatus": 401,
+    "ownerSessionLookupUnknownId": 404,
+    "ownerPendingNotices": 200,
+    "interruptionRecoveryHook": true
+  },
+  "interruptionRecovery": "A seeded active-transition.json pointing at a missing source session produced recovery-dropped and was cleared at boot; resume, abandonment and retry paths are covered by npm run check:recovery (in-memory fixtures).",
+  "limitation": "Recheck of the existing runtime version after the 1.3.0 compatibility changes and the 1.4.0 interruption recovery; host load, HTTP authorization and the recovery boot hook only. The full acceptance below was recorded for plugin 1.2.0 and is kept as history, not reapplied to 1.4.0.",
+  "history": [
+    {
+      "plugin": "1.2.0",
+      "acceptance": "full",
+      "runtimeVerified": true,
+      "checkedAt": "2026-11-11T07:26:36.784Z",
+      "platform": "Windows",
+      "environment": "installed DSH CLI with isolated home and profile",
+      "model": "localhost fixture only; no provider credentials or real model quality assessment",
+      "checks": {
+        "tenHumanMessagesOneRollover": true,
+        "workspaceAndDirectoryInherited": true,
+        "modelInherited": true,
+        "frozenTodosAndActiveStep": true,
+        "continuationTodoProgress": true,
+        "archivedReadonly": true,
+        "restoredWritePersistsAcrossRefresh": true,
+        "restoredVolumeDoesNotRolloverAgain": true,
+        "realHostRestartPreservesIndexAndSnapshot": true,
+        "anonymousHTTPStatus": 401,
+        "sourceNavigationAndCopyJSON": true,
+        "inlineSlotLifecycleFixedAndRechecked": true
+      },
+      "browser": "manual automation through computer-use; no plugin warnings after fix and real restart",
+      "limitation": "Host reconnect logged a native released-session-reference error; plugin UI recovered after page reload. No full Bot or production provider acceptance.",
+      "sourceDigests": {
+        "client.js": "25a484847caf9a2ec71b11817d3c147c83fd546f2f80582826df124d742c2b69",
+        "src/server/plugin.mjs": "6afd4b8d5e6c03082240ca2f7304bff9fd3ec0e28bfa32e1fe369458f4a48ae5",
+        "src/server/host-adapter.mjs": "d145284cfa392d64b00d45f40ab308b320d768dc23606bbdbb048c0db6b25dd6",
+        "src/server/compatibility.mjs": "5572940c2bb6fc16dd0393f369417bd9acc025ab65fd7df5f370ededf454ce38"
+      }
+    }
+  ],
+  "sourceDigests": {
+    "client.js": "d73733349c391537fa70fa8cb2bd17e37dcd8e991a0ca19142c9228294a7c310",
+    "src/server/plugin.mjs": "11d398896552646abe8a3b94a88c87c9ce806829ce8a2c234cb4f570e9e9eda3",
+    "src/server/notice-route.mjs": "727b86c94d6192c39928391f9e91e2d14fe23b8d5126b53a421e2e60fed73c37",
+    "src/server/host-adapter.mjs": "8fac0370b2b3251f5122795a1af65bd8902e59deb68d70d031e6f8c8929aead9",
+    "src/server/compatibility.mjs": "5572940c2bb6fc16dd0393f369417bd9acc025ab65fd7df5f370ededf454ce38",
+    "src/application/rollover.mjs": "a0cc9f4d22ab6e8ffba01ff21ef70aa17cef416ddd9174597c84d59cbe9d8ec5",
+    "src/application/recovery.mjs": "6708bc7788c9d6b82d04a7b9b4e451d63a7dadc89eb7c1d3c2a4a7c13a507c06",
+    "src/storage/rollover-state.mjs": "9042f7abfb7ba8ca280ea409bd068871da1ad6197adbb913d6758ccb5ba7a0c1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "level": "isolated-package-install",
+  "runtimeVerified": false,
+  "checkedAt": "2026-12-23T23:39:30.698Z",
+  "platform": "win32",
+  "node": "v24.21.0",
+  "name": "dsh-session-rollover",
+  "version": "1.4.0",
+  "files": 73,
+  "sha256": "3e3e7fd0bb897bb8ab95ef38ffae3ca15219400285ef9fb164212f413886ce61",
+  "artifact": "dsh-session-rollover-1.4.0.tgz"
+}

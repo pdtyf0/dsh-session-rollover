@@ -1,0 +1,92 @@
+{
+  "level": "public-declaration-smoke",
+  "runtimeVerified": false,
+  "checkedAt": "2026-12-23T23:39:40.588Z",
+  "baseline": "0.2.1-rc.5",
+  "targets": [
+    {
+      "version": "0.4.0-alpha.1",
+      "passed": true,
+      "packages": [
+        {
+          "package": "@deepseek-ai/dsh-session",
+          "version": "0.4.0-alpha.1",
+          "integrity": "sha512-0amr/27jb3eQBZvwqpmYxfvVblYitvG/zomzvYqRU4vTHImMN8UOR0/u/HusoxaI+ukC13jGtDjJYYZTOl43FA==",
+          "declarations": 12,
+          "missing": []
+        },
+        {
+          "package": "@deepseek-ai/dsh-session-title",
+          "version": "0.4.0-alpha.1",
+          "integrity": "sha512-C4ASM1zpfgZLZs17Kan6fXNtxKNNcNBEZwN2GpqaxhIngb/UxncqgAAPqRQgw491hyen02d+JW3ZiEDXAl/sQg==",
+          "declarations": 4,
+          "missing": []
+        },
+        {
+          "package": "@deepseek-ai/dsh-api-session-controller",
+          "version": "0.4.0-alpha.1",
+          "integrity": "sha512-pVKML7joorew8godZqaIHpblfWGooubzboQ0Ssh+GUfxBMy2Wr35hHpiA4a8CcPdQz2CUjDFfMCQ7gWyRdDZtA==",
+          "declarations": 46,
+          "missing": []
+        },
+        {
+          "package": "@deepseek-ai/dsh-session-projection",
+          "version": "0.4.0-alpha.1",
+          "integrity": "sha512-sqUurr+rCTiO6+qMuYU+KdShE13LE+sPwQhLO8rL2NOmcgohzmxXmvx5JT6afJDm/Ld3Hp1CkppqwFyyGQ+RtQ==",
+          "declarations": 2,
+          "missing": []
+        },
+        {
+          "package": "@deepseek-ai/dsh-working-directory",
+          "version": "0.4.0-alpha.1",
+          "integrity": "sha512-jIuwUuW98IvUgUmcwaRbhgB7+SFiHFRGaR4XjWRnvm5Yn2z+dgqyvSDoCHw0uvQrtx70+oEPnt/f1DQYTKBZLw==",
+          "declarations": 3,
+          "missing": []
+        },
+        {
+          "package": "@deepseek-ai/dsh-workspace",
+          "version": "0.4.0-alpha.1",
+          "integrity": "sha512-+PO36WT76SbHuy6xK6M/A/VoYAXEqGd2YBy5DoPEVJvez2RSmhkHXOFsGWzN84J2Lu6qc/S7qZ7h2ICedlKzMA==",
+          "declarations": 6,
+          "missing": []
+        },
+        {
+          "package": "@deepseek-ai/dsh-agent",
+          "version": "0.4.0-alpha.1",
+          "integrity": "sha512-qpr3xUtDAlGl3ZA1sIDiCDVuVaYJKg3P8lP4NtsC+QK8RwVL4ZGlUHQJctoGLpog1rO5iJPrqSSaqEoyCx/L8g==",
+          "declarations": 8,
+          "missing": []
+        },
+        {
+          "package": "@deepseek-ai/dsh-client-connection",
+          "version": "0.4.0-alpha.1",
+          "integrity": "sha512-cc1q8JU3he8UZu03dBgZJ+dFQCqaTPmoY1ennwOfSmSw8RY9GyRUXhZzqkSTm1b5TW/pjNI4YeuyWgPKBU33AA==",
+          "declarations": 19,
+          "missing": []
+        },
+        {
+          "package": "@deepseek-ai/dsh-client-ui-conversation",
+          "version": "0.4.0-alpha.1",
+          "integrity": "sha512-UXsBudc7mXX84W3UTcMm68xvayQp34mBloAQkCKSLh3cMMD1v9vGWeDGJOWK6X1DntgGy8OfVKXSz66Le5OPBA==",
+          "declarations": 86,
+          "missing": []
+        },
+        {
+          "package": "@deepseek-ai/dsh-client-ui-workspace",
+          "version": "0.4.0-alpha.1",
+          "integrity": "sha512-dxLAY7ngOftgIsLuzY0iNRBanPnnaRMRsdF7gyDwX0ZDxRiPrljtmwu9LoY4pvJUJfSQB2rb9MhAHjIzTXCtyA==",
+          "declarations": 27,
+          "missing": []
+        },
+        {
+          "package": "@deepseek-ai/dsh-client-ui-slots",
+          "version": "0.4.0-alpha.1",
+          "integrity": "sha512-4gWCqEnuQLp/FK8PneofhIupEb5OaMtXHKaVrap6wrF9HAh2CAV3/CYVt6x9K+g9lETyreDd8+rnxlyPbtWWqw==",
+          "declarations": 3,
+          "missing": []
+        }
+      ]
+    }
+  ],
+  "passed": true
+}

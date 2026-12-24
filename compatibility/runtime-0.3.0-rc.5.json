@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "acceptance": "host-load",
+  "runtimeVerified": false,
+  "checkedAt": "2026-12-23T23:38:00.000Z",
+  "dsh": "0.3.0-rc.5",
+  "plugin": "1.4.0",
+  "platform": "Windows",
+  "node": "24.21.0",
+  "environment": "npm-installed DSH CLI, isolated DSH_HOME and a profile created from the shipped web template",
+  "model": "none; no provider credentials or local model fixture, so conversation turns were not exercised",
+  "checks": {
+    "pluginActivatedWithoutWarnings": true,
+    "compatibilityReportCompatible": true,
+    "httpRouteRegistered": true,
+    "anonymousHTTPStatus": 401,
+    "ownerSessionLookupUnknownId": 404,
+    "ownerPendingNotices": 200,
+    "interruptionRecoveryHook": true
+  },
+  "regressions": [
+    {
+      "api": "connection.authentication",
+      "symptom": "Owner HTTP request on the panel route returned 500 cannot get property \"connection.authentication\" without inject",
+      "fix": "Capture the connection instance inside ctx.inject(['connection.authentication']), keep ctx.connection as the fallback for hosts without that sub-service"
+    }
+  ],
+  "interruptionRecovery": "A seeded active-transition.json pointing at a missing source session produced recovery-dropped and was cleared at boot; the journal lifecycle, resume, abandonment and retry paths are covered by npm run check:recovery (in-memory fixtures) rather than a real conversation.",
+  "limitation": "Host load, HTTP authorization and the recovery boot hook only. Ten-message rollover, model and workspace inheritance, todo handoff, source navigation, archive read-only, restart recovery of a real mid-transaction crash, browser rendering and retry-after-interruption with a live model were not exercised in this round.",
+  "sourceDigests": {
+    "client.js": "d73733349c391537fa70fa8cb2bd17e37dcd8e991a0ca19142c9228294a7c310",
+    "src/server/plugin.mjs": "11d398896552646abe8a3b94a88c87c9ce806829ce8a2c234cb4f570e9e9eda3",
+    "src/server/notice-route.mjs": "727b86c94d6192c39928391f9e91e2d14fe23b8d5126b53a421e2e60fed73c37",
+    "src/server/host-adapter.mjs": "8fac0370b2b3251f5122795a1af65bd8902e59deb68d70d031e6f8c8929aead9",
+    "src/server/compatibility.mjs": "5572940c2bb6fc16dd0393f369417bd9acc025ab65fd7df5f370ededf454ce38",
+    "src/application/rollover.mjs": "a0cc9f4d22ab6e8ffba01ff21ef70aa17cef416ddd9174597c84d59cbe9d8ec5",
+    "src/application/recovery.mjs": "6708bc7788c9d6b82d04a7b9b4e451d63a7dadc89eb7c1d3c2a4a7c13a507c06",
+    "src/storage/rollover-state.mjs": "9042f7abfb7ba8ca280ea409bd068871da1ad6197adbb913d6758ccb5ba7a0c1"
+  }
+}
